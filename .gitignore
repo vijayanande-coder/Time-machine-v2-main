@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.chroma/
+.streamlit/
+data/uploads/*
+!data/uploads/.gitkeep
+data/time_machine.db
+data/chroma_db/
+data/cache/
+reports/*.pdf
+reports/*.csv
